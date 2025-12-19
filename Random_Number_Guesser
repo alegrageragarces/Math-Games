@@ -1,0 +1,27 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+
+int main() {
+    int valorLeido = 0, numero = 0;
+
+    srand(time(NULL));
+    numero = 1 + rand() % 10;
+
+    do {
+        printf("Numero? ");
+        scanf("%d", &valorLeido);
+
+        if (valorLeido > numero) {
+            printf("El numero es menor\n");
+        }
+        else if (valorLeido < numero) {
+            printf("El numero es mayor\n");
+        }
+
+    } while (valorLeido != numero);
+
+    printf("Has acertado %d\n", numero);
+
+    return 0;
+}
