@@ -4,21 +4,24 @@
 
 int main() {
     int valorLeido = 0, numero = 0;
-
+//Creates a pseudo-random number between 0 and 1000
     srand(time(NULL));
     numero = 1 + rand() % 10;
 
     do {
+//Lets user try to guess the number
         printf("Numero? ");
         scanf("%d", &valorLeido);
 
+// Warns that the number guessed is too high
         if (valorLeido > numero) {
             printf("El numero es menor\n");
         }
+// Warns that the number guessed is too low
         else if (valorLeido < numero) {
             printf("El numero es mayor\n");
         }
-
+// The loop doesn't stop until the number is accurately guessed
     } while (valorLeido != numero);
 
     printf("Has acertado %d\n", numero);
