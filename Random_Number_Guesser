@@ -9,19 +9,19 @@ int main() {
     numero = 1 + rand() % 10;
 
     do {
-//Lets user try to guess the number
+//Lets user try to guess the number that the computer generated
         printf("Numero? ");
         scanf("%d", &valorLeido);
 
-// Warns that the number guessed is too high
+// Warns that the number guessed by the user is higher than the one generated 
         if (valorLeido > numero) {
             printf("El numero es menor\n");
         }
-// Warns that the number guessed is too low
+// Warns that the number guessed by the user is lower than the one generated 
         else if (valorLeido < numero) {
             printf("El numero es mayor\n");
         }
-// The loop doesn't stop until the number is accurately guessed
+// The loop doesn't stop until the number generated is accurately guessed
     } while (valorLeido != numero);
 
     printf("Has acertado %d\n", numero);
